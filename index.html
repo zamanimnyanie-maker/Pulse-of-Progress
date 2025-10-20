@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pulse of Progress | Urban Garden Planner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>🌱 Pulse of Progress</h1>
+    <nav>
+      <a href="#" onclick="showSection('homeSection')">Home</a>
+      <a href="#" onclick="showSection('aboutSection')">About Us</a>
+      <a href="#" onclick="showSection('plannerSection')">Garden Planner</a>
+      <a href="#" onclick="showSection('authSection')" id="authLink">Login/Register</a>
+      <button id="logoutBtn" style="display:none;">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="welcome"></div>
+
+    <!-- Auth Section -->
+    <section id="authSection" class="active">
+      <div id="auth-overlay" class="auth-container">
+        <div class="tabs">
+          <button id="loginTab" class="active">Login</button>
+          <button id="registerTab">Register</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm" class="auth-form active">
+          <label>Email:
+            <input type="email" id="loginEmail" placeholder="you@example.com" required>
+          </label>
+          <label>Password:
+            <input type="password" id="loginPassword" placeholder="Enter password" required>
+          </label>
+          <div class="error" id="loginError"></div>
+          <button type="submit">Login</button>
+        </form>
+
+        <!-- Register Form -->
+        <form id="registerForm" class="auth-form">
+          <label>Full Name:
+            <input type="text" id="regName" placeholder="Your Name" required>
+          </label>
+          <label>Email:
+            <input type="email" id="regEmail" placeholder="you@example.com" required>
+          </label>
+          <label>Password:
+            <input type="password" id="regPassword" placeholder="Enter password" required>
+          </label>
+          <label>Confirm Password:
+            <input type="password" id="regConfirmPassword" placeholder="Confirm password" required>
+          </label>
+          <div class="error" id="regError"></div>
+          <button type="submit">Register</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Home Section -->
+    <section id="homeSection">
+      <h2>Assesing How Water Scarcity Affects Food Gardening In Urban Areas</h2>
+      <p1>Introduction To Water Scarcity
+        Since the rains of 2013–2014, South Africa’s water crisis has deepened—becoming a 
+        persistent reality by 2015 and continuing into 2025. In Gauteng, communities like 
+        Soshanguve, Ga-Rankuwa, and Mabopane have faced recent supply interruptions due to 
+        infrastructure inspections and growing pressure on reservoirs like Hartebeeshoek.</p1>
+        
+        <p2>As Dr Jackie King reminds us, “Water is more than a resource – it is a system that 
+        supports ecosystems, cultures, and livelihoods.” Yet many residents feel that gardening 
+        is no longer possible, missing out on the benefits of growing their own food.</p2>
+        
+        <p3>Water scarcity comes in two forms:
+        - Physical scarcity: when there simply isn’t enough water to meet demand.
+        - Economic scarcity: when water exists, but access is limited by financial or infrastructural barriers.
+        This platform explores how we can rethink gardening, sustainability, and water use—empowering communities 
+        to adapt and thrive, even in times of scarcity.</p3>
+      <img src="Food Garden.jpg" alt="Food garden" style="max-width:500px; border-radius:12px; margin-top:1rem; overflow: hidden;">
+    </section>
+        
+
+    <!-- About Us Section -->
+    <section id="aboutSection">
+      <h2 style="text-align:center;">Meet the Team</h2>
+      <div class="team-container">
+        <div class="team-member">
+          <img src="Lesedi.jpg" alt="Lesedi">
+          <h3>Lesedi Brutus Makunyane 232270217 (Developer) (TUT)</h3>
+          <p>Group leader and developer of the cost calculator tool.</p>
+        </div>
+        <div class="team-member">
+          <img src="Zamani.jpg" alt="Zamani">
+          <h3>Zamani Mnyani 250048548 (Developer) (TUT)</h3>
+          <p>Responsible for front-end design, validation, and integration.</p>
+        </div>
+        <div class="team-member">
+          <img src="Luyanda.jpg" alt="Luyanda">
+          <h3>Luyanda Nompilo Motsepe 240421747 (TUT)</h3>
+          <p>Luyanda oversaw quality control, reviewing all aspects of the
+             project to ensure accuracy, consistency, clarity, and proper
+              formatting.</p>
+        </div>
+                <div class="team-member">
+          <img src="Mmola.jpg" alt="Lehlogonolo Mmola">
+          <h3>Lehlogonolo Mmola 241781640 (TUT) </h3>
+          <p>Collected and verified information and managed documentation.</p>
+        </div>
+                <div class="team-member">
+          <img src="Siyabonga.jpg" alt="Siyabonga Gift Mkhatshwa">
+          <h3>Siyabonga Gift Mkhatshwa 250161921 (TUT) </h3>
+          <p>Siyabonga gathered and analyzed detailed information on South African
+             food gardens, while Samukele helped summarize the findings to guide the
+              project's digital solution.</p>
+        </div>
+                <div class="team-member">
+          <img src="Samukele.jpg" alt="Samukele Innocent Mthombeni">
+          <h3>Samukele Innocent Mthombeni 242721578 (TUT)</h3>
+          <p>Samukele researched the social and economic impacts of food insecurity,
+             analyzing community gardens to inform the project’s objectives and ensure
+              solutions meet real community needs.</p>
+        </div>
+                <div class="team-member">
+          <img src="Yicabangele.jpg" alt="Yicabangele Mchunu">
+          <h3>Yicabangele Mchunu 241358925 (TUT) </h3>
+          <p>Yicabangele handled quality assurance, cross-checking data and
+             testing the GrowSmart calculator to ensure the project’s accuracy
+              and professionalism.</p>
+        </div>
+                <div class="team-member">
+          <img src="Thiona.jpg" alt="Thiona Manala">
+          <h3>Thiona Manala 241690989 (TUT) </h3>
+          <p>Thiona oversaw quality control, reviewing all aspects of the
+             project to ensure accuracy, consistency, clarity, and proper
+              formatting.
+            </p>
+        </div>
+                <div class="team-member">
+          <img src="Nhlanzeko.jpg" alt="Nhlanzeko Ndaba">
+          <h3>Nhlanzeko Ndaba 240532743 (TUT) (Researcher & Writer)</h3>
+          <p>Collected and verified information and managed documentation.</p>
+        </div>
+                <div class="team-member">
+          <img src="Mpadeng.jpg" alt="Gontse Mpadeng">
+          <h3>Gontse Mpadeng 250310200 (TUT) (Researcher & Writer)</h3>
+          <p>Collected and verified information and managed documentation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planner Section -->
+    <section id="plannerSection">
+      <h2>Garden Planner Tool</h2>
+      
+      <div class="calculator">
+        <h3>Cost Calculator</h3>
+        <label>Number of plants:
+          <input type="number" id="numPlants" min="0" value="0">
+        </label>
+        <label>Liters of water per week:
+          <input type="number" id="waterLiters" min="0" value="0">
+        </label>
+        <label>Fertilizer/Compost (optional cost):
+          <input type="number" id="fertilizerCost" min="0" value="0">
+        </label>
+        <button id="calculateBtn">Calculate Cost</button>
+        <p>Total Estimated Cost: <span id="totalCost">0</span> ZAR</p>
+      </div>
+
+      <div class="chatbot">
+        <h3>Gardening Chatbot</h3>
+        <div id="chatBox">
+          <div id="messages"></div>
+          <input type="text" id="chatInput" placeholder="Ask a gardening question...">
+          <button id="sendBtn">Send</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Pulse of Progress | Designed for sustainable living in South Africa</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
